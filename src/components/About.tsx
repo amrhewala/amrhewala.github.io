@@ -20,7 +20,7 @@ At GAFI's Suez Free Zone, I led the computerization of my own department, the Fi
 
 My studies took me through MBA studies in Business Administration at Suez Canal University and development economics at the University of Vienna, together with German language studies. Those years shaped how I think about economics, policy, and business, and they sit at the core of how I work with data today.
 
-I work where data meets business: analytical skills, databases, and quantitative research, delivered through Power BI, Python, SQL, and Excel. If you're looking for someone who can turn complex datasets into clear, defensible decisions, let's connect.`}
+I work where data meets business: analytical skills, databases, and quantitative research, delivered through Power BI, Python, and Excel, with a basic working knowledge of SQL. If you're looking for someone who can turn complex datasets into clear, defensible decisions, let's connect.`}
               maxLines={3}
             />
           </CardContent>
