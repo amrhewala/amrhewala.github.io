@@ -14,7 +14,7 @@ export const About = () => {
           </CardHeader>
           <CardContent className="text-lg leading-relaxed">
             <CollapsibleText
-              text={`I'm a Senior Data Analytics Team Leader at Egypt's General Authority for Investment and Free Zones (GAFI), with more than 19 years of experience turning financial and operational data into decisions. Alongside my public-sector career, I founded a European consulting company, Family Company s.r.o., and have led it as CEO since 2015: on the ground in Slovakia until September 2018, and remotely since then.
+              text={`I'm a Senior Data Analytics Team Leader at Egypt's General Authority for Investment and Free Zones (GAFI), with more than 19 years of experience turning financial and operational data into decisions. Alongside my public-sector career, I founded a European consulting company, Family Company s.r.o., and led it as CEO in Slovakia from 2015 to September 2018.
 
 At GAFI's Suez Free Zone, I led the computerization of my own department, the Financial Follow-up Department, replacing its paper-based bookkeeping with a database I designed and have built and maintained from 2008 until today. That system covers bookkeeping, registrations, and accounting records for free-zone projects, and it grew into the reports, queries, and Power BI dashboards the department relies on every day. In my current role I lead a team of data analysts and set the department's analysis and visualization standards.
 
