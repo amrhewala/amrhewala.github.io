@@ -27,7 +27,7 @@ export const skills: SkillOrLanguage[] = [
   { name: "Data Cleansing", level: "expert", category: "Data Analysis & Visualization" },
   { name: "Presentations", level: "advanced", category: "Data Analysis & Visualization" },
   
-  { name: "SQL", level: "advanced", category: "Programming & Databases" },
+  { name: "SQL", level: "beginner", category: "Programming & Databases" },
   { name: "Python", level: "advanced", category: "Programming & Databases" },
   { name: "Pandas", level: "advanced", category: "Programming & Databases" },
   { name: "NumPy", level: "advanced", category: "Programming & Databases" },
