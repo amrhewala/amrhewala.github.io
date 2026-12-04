@@ -37,8 +37,8 @@ const experiences = [{
 }, {
   title: "Founder & CEO",
   company: "Family Company s.r.o",
-  period: "2015 - Present",
-  description: "Family Company is a multi-service provider offering consulting and support for small and medium enterprises and business entrepreneurs. Founded the company in Slovakia and ran it on the ground until September 2018; managing it remotely since then.",
+  period: "2015 - 2018",
+  description: "Family Company is a multi-service provider offering consulting and support for small and medium enterprises and business entrepreneurs. Founded the company in Slovakia and ran it on the ground until September 2018.",
   skills: ["Business Consultation", "Business Entrepreneurs Consulting ", "Companies Formation", "Legal Services", "IT Services"]
 }, {
   title: " Data Specialist",
