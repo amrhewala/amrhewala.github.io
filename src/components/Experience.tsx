@@ -15,7 +15,8 @@ const experiences = [{
     "Built databases for investor requests, including residence and work permits, and for tracking responses to the Central Auditing Organization's annual report.",
     "Computerized declarations processing at Port Tawfik in early 2026, its first computerization since the zone opened. Set up the data-entry room, equipment, power and network, and trained staff and project representatives.",
     "Proposed an initiative to organize work instructions, forms and the quality manual. The head of the Authority accepted it and recommended implementation through the Central Quality and Central Systems departments.",
-    "Review the zone's information on Egypt's Investment Map and represent the zone in the Authority's complaints system."
+    "Representative and reviewer for the Suez Free Zone on Egypt's Investment Map (the national investment map of the Arab Republic of Egypt), and on the zone's file with UNIDO (United Nations Industrial Development Organization).",
+    "Also the zone's representative in the Authority's complaints system."
   ],
   skills: ["Power BI", "DAX", "Team Leadership", "Python", "Agile"]
 }, {
