@@ -1,6 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { BookOpen, FileText, Mail } from "lucide-react";
+import { BookOpen, FileText, Mail, Microscope, ExternalLink } from "lucide-react";
 
 const MAILTO =
   "mailto:amrhewala@gmail.com?subject=Full%20study%20request%20%E2%80%94%20Digital%20Management%20and%20Crisis%20Management%20(2023)";
@@ -8,6 +8,8 @@ const SUMMARY_EN =
   "https://drive.google.com/file/d/1vvRZ1O8d9noQa6FxhUWRevAdkaGCaiCE/view";
 const SUMMARY_AR =
   "https://drive.google.com/file/d/1iwdhbz9-P2KdM_kpY3NwwXFw7fklaxqU/view";
+const ZENODO_FULL = "https://doi.org/10.5281/zenodo.25417848";
+const ZENODO_SUMMARIES = "https://doi.org/10.5281/zenodo.25417964";
 
 const linkClass =
   "inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90";
@@ -16,11 +18,23 @@ const linkSecondaryClass =
 
 export const Research = () => {
   return (
-    <section id="research" className="py-24 bg-gradient-to-br from-accent/5 to-primary/5">
-      <div className="container">
-        <h2 className="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-          Research
-        </h2>
+    <section id="research" className="py-16 relative overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-accent/5 to-background" />
+      <div className="container relative">
+        <Card className="backdrop-blur-xl bg-white/80 border-none shadow-lg hover:shadow-xl transition-all duration-500">
+          <CardHeader className="pb-2">
+            <div className="flex flex-col items-center justify-center gap-4">
+              <div className="flex items-center gap-3">
+                <Microscope className="w-8 h-8 text-accent" />
+                <CardTitle className="text-4xl md:text-5xl font-bold text-center text-primary">
+                  Research
+                </CardTitle>
+                <Microscope className="w-8 h-8 text-accent" />
+              </div>
+              <div className="h-1 w-32 bg-accent rounded-full" />
+            </div>
+          </CardHeader>
+          <CardContent className="p-6">
         <div className="mx-auto max-w-4xl">
           <Card className="group hover:shadow-xl transition-all duration-300">
             <CardHeader>
@@ -71,9 +85,27 @@ export const Research = () => {
                 ))}
               </div>
               <div className="flex flex-wrap gap-3 mb-4">
-                <a className={linkClass} href={MAILTO}>
+                <a
+                  className={linkClass}
+                  href={ZENODO_FULL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <ExternalLink className="w-4 h-4" />
+                  Full study on Zenodo (request access)
+                </a>
+                <a
+                  className={linkClass}
+                  href={ZENODO_SUMMARIES}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <ExternalLink className="w-4 h-4" />
+                  Summaries on Zenodo (open)
+                </a>
+                <a className={linkSecondaryClass} href={MAILTO}>
                   <Mail className="w-4 h-4" />
-                  Request the full study (144 pages)
+                  Request by email
                 </a>
                 <a
                   className={linkSecondaryClass}
@@ -98,6 +130,16 @@ export const Research = () => {
                 Status: completed and supervised to final submission in 2023; the
                 degree was not conferred because the program's legal maximum duration
                 elapsed.
+              </p>
+              <p className="text-sm text-gray-500 mb-8">
+                Archived on Zenodo — full study DOI:{" "}
+                <a className="text-primary underline" href={ZENODO_FULL} target="_blank" rel="noopener noreferrer">
+                  10.5281/zenodo.25417848
+                </a>
+                {" "}· summaries DOI:{" "}
+                <a className="text-primary underline" href={ZENODO_SUMMARIES} target="_blank" rel="noopener noreferrer">
+                  10.5281/zenodo.25417964
+                </a>
               </p>
 
               <hr className="border-accent/20 mb-8" />
@@ -126,9 +168,27 @@ export const Research = () => {
                   إعادة الهيكلة وحدهما.
                 </p>
                 <div className="flex flex-wrap gap-3 mb-4">
-                  <a className={linkClass} href={MAILTO}>
+                  <a
+                    className={linkClass}
+                    href={ZENODO_FULL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                    الدراسة الكاملة على Zenodo (بطلب وصول)
+                  </a>
+                  <a
+                    className={linkClass}
+                    href={ZENODO_SUMMARIES}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                    الملخصات على Zenodo (مفتوحة)
+                  </a>
+                  <a className={linkSecondaryClass} href={MAILTO}>
                     <Mail className="w-4 h-4" />
-                    طلب الدراسة الكاملة (144 صفحة)
+                    طلب بالبريد الإلكتروني
                   </a>
                   <a
                     className={linkSecondaryClass}
@@ -153,10 +213,22 @@ export const Research = () => {
                   الحالة: بحث مكتمل بإشراف أكاديمي حتى مرحلة التقديم النهائي في
                   2023؛ ولم تُمنح الدرجة لانتهاء المدة القانونية للبرنامج.
                 </p>
+                <p className="text-sm text-gray-500 mt-2">
+                  محفوظ على Zenodo — DOI الدراسة الكاملة:{" "}
+                  <a className="text-primary underline" href={ZENODO_FULL} target="_blank" rel="noopener noreferrer">
+                    10.5281/zenodo.25417848
+                  </a>
+                  {" "}· DOI الملخصات:{" "}
+                  <a className="text-primary underline" href={ZENODO_SUMMARIES} target="_blank" rel="noopener noreferrer">
+                    10.5281/zenodo.25417964
+                  </a>
+                </p>
               </div>
             </CardContent>
           </Card>
         </div>
+          </CardContent>
+        </Card>
       </div>
     </section>
   );
