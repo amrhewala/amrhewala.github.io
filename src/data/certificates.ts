@@ -52,5 +52,16 @@ export const certificates = [
     image: "/lovable-uploads/SQL_Mimo.png",
     institution: "Mimo",
     color: "#00C853"
-  }
-];
+  },
+  {
+    name: "Foundations of Data Science",
+    image: "/Google__G__logo.svg.png",
+    institution: "Google (Aug 2025)",
+    color: "#4285F4"
+  },
+  {
+    name: "Data Fundamentals",
+    image: "/ibm-badge.svg",
+    institution: "IBM (Jun 2025)",
+    color: "#0530AD"
+}];

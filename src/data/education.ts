@@ -7,8 +7,8 @@ export const education = [
     fullDescription: `DEPI – Microsoft Power BI Engineer scholarship
  (Oct 2024 - May 2025)
 Digital Egypt Pioneers Initiative (DEPI) – Microsoft Power BI Engineer Track Offered by the Ministry of Communications and Information Technology (MCIT),
-    this scholarship focuses on data analytics using Microsoft Power BI and Azure services.
-    Participants will gain expertise in collecting, analyzing, and visualizing data to extract meaningful insights for informed decision-making.
+    this scholarship focused on data analytics using Microsoft Power BI and Azure services.
+    Participants gained expertise in collecting, analyzing, and visualizing data to extract meaningful insights for informed decision-making.
 Key Learning Outcomes:
 Data collection, cleaning, and integration from various sources
 Building interactive dashboards and reports using Power BI
@@ -16,7 +16,7 @@ Utilizing DAX for advanced calculations and data analysis
 Developing predictive models with machine learning
 Understanding data governance and quality management
 Hands-on experience with Tableau Desktop fundamentals and intermediate concepts
-Tools I gained through the course::
+Tools I gained through the course:
 -Prompt Engineering
 -Data Analysis & Data-Driven Decisions
 -Power BI (Data Extraction, Cleaning, Modeling, Visualization, Publishing)
@@ -45,16 +45,18 @@ Skills: Matplotlib · Data Manipulation · Perform EDA · Python · Pandas · Vi
     name: "MBA Studies, Business Administration and Management",
     logo: "/Suez_Canal_University.png",
     color: "#1a365d",
-    description: "MBA Studies, Suez Canal University, Business Administration and Management.",
+    description: "MBA Studies, Suez Canal University, Business Administration and Management (2014-2015).",
     fullDescription: `MBA Studies, Suez Canal University
-Business Administration and Management`,
+Business Administration and Management
+(2014 - 2015)`,
   },
   {
     name: "Development Economics, University of Vienna",
     logo: "/Uni.png",
     color: "#00274C",
-    description: "Development Economics, University of Vienna.",
-    fullDescription: `Development Economics, University of Vienna`,
+    description: "Development Economics, University of Vienna (2016-2019).",
+    fullDescription: `Development Economics, University of Vienna
+(2016 - 2019)`,
   },
   {
     name: "Bachelor's degree in Science & Education, Mathematics",

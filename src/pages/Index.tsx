@@ -3,6 +3,7 @@ import { ProfileSection } from "@/components/sections/ProfileSection";
 import { About } from "@/components/About";
 import { Experience } from "@/components/Experience";
 import { Portfolio } from "@/components/Portfolio";
+import { Research } from "@/components/Research";
 import { ContactForm } from "@/components/ContactForm";
 import { CertificatesCarousel } from "@/components/hero/CertificatesCarousel";
 import { Skills } from "@/components/Skills";
@@ -45,6 +46,7 @@ const sections = [
     ) 
   },
   { id: 'portfolio', component: <Portfolio /> },
+  { id: 'research', component: <Research /> },
   { id: 'skills', component: <Skills /> },
   { id: 'articles', component: <ArticlesSection /> },
   { id: 'experience', component: <Experience /> },
