@@ -37,7 +37,7 @@ export const Skills = () => {
                 <h3 className="text-2xl font-semibold text-primary flex items-center gap-2 before:content-[''] before:w-2 before:h-8 before:bg-accent before:rounded-full">
                   <span className="ml-2">Technical Proficiency</span>
                 </h3>
-                <p className="text-sm text-gray-500 mb-4">
+                <p className="text-sm text-gray-500 mb-4 flex flex-wrap items-center gap-x-2 gap-y-1">
                   <span className="inline-flex items-center gap-1"><Star className="w-4 h-4 text-accent fill-accent" /> Expert</span> &nbsp;•&nbsp;
                   <span className="inline-flex items-center gap-1"><StarHalf className="w-4 h-4 text-blue-500" /> Advanced</span> &nbsp;•&nbsp;
                   <span className="inline-flex items-center gap-1"><CircleDot className="w-4 h-4 text-yellow-500" /> Intermediate</span> &nbsp;•&nbsp;

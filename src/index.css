@@ -36,6 +36,12 @@
     @apply bg-background text-foreground font-sans;
   }
 
+  html,
+  body {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
   @keyframes fade-in {
     from {
       opacity: 0;
